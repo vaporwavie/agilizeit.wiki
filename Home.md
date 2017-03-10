@@ -1,1 +1,1 @@
-Welcome to the agilizeit wiki!
+Hey, bem vindo à wiki! Aqui você poderá dar uma lida sobre experiências que tive durante o desenvolvimento do script, além de algumas dicas de usabilidade e uns exemplos de shell aplicados no próprio projeto :smile:
